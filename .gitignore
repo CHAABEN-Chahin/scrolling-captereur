@@ -1,0 +1,94 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.pdb
+*.egg
+*.eggs/
+dist/
+build/
+*.whl
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+*.~
+.env/
+.venv/
+venv/
+ENV/
+.env
+.venv
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# Results, cache, and media
+results/
+cache/
+media/
+
+# Chrome extension history
+track_history/Track/browsing_history.json
+
+# Ollama models
+ollama/
+
+# Misc
+.DS_Store
+Thumbs.db
+*.sqlite
+*.db
+*.tar.gz
+*.zip
+*.7z
+*.rar
+*.exe
+*.dll
+*.so
+*.out
+*.app
+*.bin
+*.pid
+*.pid.lock
+
+# Test outputs
+*.coverage
+htmlcov/
+
+# Ignore auto-generated files
+*.auto-generated
+
+# Ignore secrets
+secrets/
+*.key
+*.pem
+*.crt
+*.env.local
+
+# Ignore temporary files
+*.tmp
+*.temp
+*.bak
+*.old
+
+# Ignore logs
+*.log
+logs/
+
+# Ignore watcher temp
+watcher_temp/
